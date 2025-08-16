@@ -1,0 +1,12 @@
+(Task 02)
+
+1) What happens when the number of hidden nodes increase?
+Model capacity increases → More hidden nodes mean the network can learn more complex patterns in the data.
+Risk of overfitting → If the model becomes too large compared to the dataset, it might memorize the training data instead of generalizing.
+Higher computation cost → More nodes mean more parameters, which increases training time and memory usage.
+Better performance up to a point → Accuracy may improve until an optimal size is reached.
+
+2) Can you explain the pattern of the accuracy when the hidden nodes increase?
+Small number of hidden nodes → Model is underfitting; accuracy is low because it cannot capture all patterns.
+Moderate number of hidden nodes → Accuracy increases because the model learns more features.
+Too many hidden nodes → Accuracy may drop on the test set due to overfitting, even if training accuracy remains high.
